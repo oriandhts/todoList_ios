@@ -13,6 +13,9 @@ struct todoListApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,
+            WorkoutRecord.self,
+            BodyWeightRecord.self,
+            MealRecord.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
